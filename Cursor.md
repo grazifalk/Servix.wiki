@@ -32,7 +32,7 @@ Begin
 End
 ```
 
-Quando terminar de navegar nos dados, é necessário fechar o cursos para terminar a leitura:
+Quando terminar de navegar nos dados, é necessário fechar o cursor para terminar a leitura:
 ```
 Close _cursorParceria;
 ```
