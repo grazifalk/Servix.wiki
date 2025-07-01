@@ -1,1 +1,1 @@
-Welcome to the Servix wiki!
+Seja bem vindo a Wiki do Servix, minha wiki particular com anotações sobre os principais conceitos de SQL.
